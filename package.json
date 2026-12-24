@@ -1,0 +1,24 @@
+{
+  "name": "playwright-js-ecommerce-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio-ready end-to-end UI automation framework using Playwright and JavaScript.",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
